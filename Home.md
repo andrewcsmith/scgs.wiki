@@ -12,5 +12,5 @@ This wiki is for coordination of materials relating to the J20 General Strike in
 
 ## Facebook events:
 
-[J20 General Strike Santa Cruz](https://www.facebook.com/events/1819896198293457/)
-[J20 Inauguration Day WALK OUT at UCSC](https://www.facebook.com/events/304547019941701/)
+- [J20 General Strike Santa Cruz](https://www.facebook.com/events/1819896198293457/)  
+- [J20 Inauguration Day WALK OUT at UCSC](https://www.facebook.com/events/304547019941701/)
