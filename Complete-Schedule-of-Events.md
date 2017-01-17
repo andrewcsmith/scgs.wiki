@@ -1,0 +1,60 @@
+Schedule of Events
+
+### 11:00 am: March from UCSC Quarry Plaza (and other schools) to Downtown
+
+### 12:00 – 1:30 pm: Gather at Clock Tower
+
+### 1:30 – 3:45 pm: Workshops, Teach-ins, and Art Projects 
+
+All-afternoon: Rising Waves Art Project (Pacific & Soquel)  
+3:30 pm: Peace Mob Gathering at Mission Plaza Park  
+
+1:30 – 2:15 pm: Session #1   
+Santa Cruz Public Library: Reproductive Justice   
+SubRosa: Spiritual Activism  
+Felix Kulpa Gallery: The Singing Scientist
+
+2:15 – 3:00 pm: Session #2   
+Galleria: Sanctuary City Santa Cruz  
+Santa Cruz Public Library: Political Change and Emerging Technologies  
+SubRosa: Post-Snowden Privacy  
+Felix Kulpa Gallery: Santa Cruz Tenants Organizing Committee
+
+3:00 – 3:45 pm: Session #3  
+Galleria: Sanctuary City Santa Cruz (continued)  
+Santa Cruz Public Library: Unions, Revolutions, and other Social Change  
+SubRosa: Yes on Ranked Choice  
+Felix Kulpa Gallery: Why Anti-Capitalism Now
+
+### 4:00 – 4:30 pm: Knock down effigy of Trump’s proposed border wall (Pacific Ave. & Mission St.) 
+
+### 5:00 pm onward: General Assembly at Clock Tower to discuss future plans, organizing actions, and resources for resisting a Trump administration
+
+## Workshops / Teach-ins: Venues and Descriptions
+
+Galleria (G): 740 Front St., Suite #165  
+Santa Cruz Public Library (SCPL): 224 Church St  
+SubRosa (SR): 703 Pacific Ave.  
+Felix Kulpa Gallery (FKG): 107 Elm St.
+
+Political Change and Emerging Technologies (2:15 @ SCPL) – Mass Surveillance, Neuromarketing, Mind Control.
+
+Post-Snowden Privacy (2:15 @ SR) – Learn how to protect your online identity, and use PGP to encrypt emails.
+
+Reproductive Justice (1:30 @ SCPL) – Workshop held by the Faculty Organizing Group at UCSC.
+
+Sanctuary City Santa Cruz (2:15 @ G) – This workshop will introduce ongoing projects related to sanctuary and anti-bullying in the Santa Cruz area and then open it up for discussion of future visions. It will focus on creating a network that will make Santa Cruz a strong sanctuary city.
+
+Santa Cruz Tenants Organizing Committee (2:15 @ FKG) – Abbreviated tenants' rights workshop to give renters present an idea about laws protecting them they may not have known about.
+
+Spiritual Activism (1:30 @ SR) – How to maintain grounding and peace of mind while engaging in effective activism in 2017 and beyond.
+
+The Singing Scientist (1:30 @ FKG) – Environmental education music for kids and adults. Local singer/songwriter and UCSC chemistry instructor will sing originals and sing-alongs to help inspire us to protect the environment and each other. 
+
+Unions, Revolutions, and Other Social Change (3:00 @ SCPL) – Workshop held by the Faculty Organizing Group at UCSC.
+
+Why Anti-Capitalism Now!? (3:00 @ FKG) – This workshop will open discussion about anti-capitalism as forming the necessary basis of political opposition today.
+
+Yes on Ranked Choice (3:00 @ SR) – A grassroots effort to reform our electoral system so that people like Trump don't end up in office again.
+
+
