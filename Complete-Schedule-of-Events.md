@@ -1,8 +1,14 @@
 Schedule of Events
 
-### 11:00 am: March from UCSC Quarry Plaza (and other schools) to Downtown
+### 9:00 - 10:30 am: People’s Inauguration at UCSC Campus
 
-### 12:00 – 1:30 pm: Gather at Clock Tower
+Kresge College Crier's Tower: [Facebook event](http://porter.ucsc.edu/news-events/peoples_inauguration.html)
+
+### 11:00 am: UCSC Campus Walkout
+
+Rally at Quarry Plaza and march to Downtown
+
+### 12:00 – 1:30 pm: General Strike Rally at the Clock Tower
 
 ### 1:30 – 3:45 pm: Workshops, Teach-ins, and Art Projects 
 
