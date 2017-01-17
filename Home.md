@@ -1,13 +1,11 @@
 This wiki is for coordination of materials relating to the J20 General Strike in Santa Cruz. 
 
-## Schedule (subject to change)
+## Compressed Schedule (subject to change)
 
 - 9:00 - 10:30 am: [People's Inauguration at UCSC: Kresge College Crier's Tower](http://porter.ucsc.edu/news-events/peoples_inauguration.html)
 - 11:00: UCSC campus walkout and march to downtown
 - 12:00-1:30: Gather for rally at Clock Tower
-- 1:30-2:15: Workshops/teach-ins #1
-- 2:15-3:00: Workshops/teach-ins #2
-- 3:00-3:45: Workshops/teach-ins #3
+- 1:30-3:45: Workshops and Teach-ins ([Complete Schedule](https://github.com/andrewcsmith/scgs/wiki/Complete-Schedule-of-Events))
 - 4:00-4:30: Knock down effigy of The Wall
 - 5:00 onward at Clock Tower Plaza: General Assembly to discuss future steps; mobile signups for future neighborhood organizing
 
