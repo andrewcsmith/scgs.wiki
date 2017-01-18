@@ -41,8 +41,8 @@ Felix Kulpa Gallery: Why Anti-Capitalism Now
 
 ## Workshops / Teach-ins: Venues and Descriptions
 
-Veterans Memorial Building (VMB): 846 Front St. 
-Santa Cruz Public Library (SCPL): 224 Church St.
+Veterans Memorial Building (VMB): 846 Front St.  
+Santa Cruz Public Library (SCPL): 224 Church St.  
 SubRosa (SR): 703 Pacific Ave.  
 Felix Kulpa Gallery (FKG): 107 Elm St.
 
@@ -58,12 +58,12 @@ Santa Cruz Tenants Organizing Committee (2:15 @ FKG) – Abbreviated tenants' ri
 
 Spiritual Activism (1:30 @ SR) – How to maintain grounding and peace of mind while engaging in effective activism in 2017 and beyond.
 
-The Singing Scientist (1:30 @ FKG) – Environmental education music for kids and adults. Local singer/songwriter and UCSC chemistry instructor will sing originals and sing-alongs to help inspire us to protect the environment and each other. 
+The Singing Scientist (1:30 @ FKG) – Environmental education music for kids and adults. Local singer/songwriter and UCSC chemistry instructor Peter Weiss will sing originals and conduct sing-alongs to help inspire us to protect the environment and each other. Peter's latest album: http://www.cdbaby.com/cd/peterweissandtheearthran
 
 Unions, Revolutions, and Other Social Change (3:00 @ SCPL) – Workshop held by the Faculty Organizing Group at UCSC.
 
-Why Anti-Capitalism Now!? (3:00 @ FKG) – This workshop will open discussion about anti-capitalism as forming the necessary basis of political opposition today.
+Why Anti-Capitalism Now!? (3:00 @ FKG) – This workshop will open discussion about anti-capitalism as forming the necessary basis of political opposition today. More information on organizers: https://scej.wordpress.com/rscsc/
 
-Yes on Ranked Choice (3:00 @ SR) – A grassroots effort to reform our electoral system so that people like Trump don't end up in office again.
+Yes on Ranked Choice (3:00 @ SR) – A grassroots effort to reform our electoral system so that people like Trump don't end up in office again. More information: www.facebook.com/yesonrankedchoice/
 
 
