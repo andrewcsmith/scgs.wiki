@@ -13,10 +13,10 @@ Rally at Quarry Plaza and march to Downtown
 ### 1:30 – 3:45 pm: Workshops, Teach-ins, and Art Projects 
 
 1:00 - 3:00 pm: Rising Waves Art Project (Pacific & Soquel)  
-More information: http://scruzclimact.pbworks.com/w/page/114531451/Rising%20Seas%20Art%20Project
+[More information](http://scruzclimact.pbworks.com/w/page/114531451/Rising%20Seas%20Art%20Project)
 
 3:30 pm: Peace Mob Gathering at Mission Plaza Park  
-More information: http://www.moveintuit.com/flash-mobs.html
+[More information](http://www.moveintuit.com/flash-mobs.html)
 
 1:30 – 2:15 pm: Session #1   
 Santa Cruz Public Library: Reproductive Justice   
@@ -58,12 +58,12 @@ Santa Cruz Tenants Organizing Committee (2:15 @ FKG) – Abbreviated tenants' ri
 
 Spiritual Activism (1:30 @ SR) – How to maintain grounding and peace of mind while engaging in effective activism in 2017 and beyond.
 
-The Singing Scientist (1:30 @ FKG) – Environmental education music for kids and adults. Local singer/songwriter and UCSC chemistry instructor Peter Weiss will sing originals and conduct sing-alongs to help inspire us to protect the environment and each other. Peter's latest album: http://www.cdbaby.com/cd/peterweissandtheearthran
+The Singing Scientist (1:30 @ FKG) – Environmental education music for kids and adults. Local singer/songwriter and UCSC chemistry instructor Peter Weiss will sing originals and conduct sing-alongs to help inspire us to protect the environment and each other. [Peter's latest album](http://www.cdbaby.com/cd/peterweissandtheearthran)
 
 Unions, Revolutions, and Other Social Change (3:00 @ SCPL) – Workshop held by the Faculty Organizing Group at UCSC.
 
-Why Anti-Capitalism Now!? (3:00 @ FKG) – This workshop will open discussion about anti-capitalism as forming the necessary basis of political opposition today. More information on organizers: https://scej.wordpress.com/rscsc/
+Why Anti-Capitalism Now!? (3:00 @ FKG) – This workshop will open discussion about anti-capitalism as forming the necessary basis of political opposition today. [More information on organizers](https://scej.wordpress.com/rscsc/)
 
-Yes on Ranked Choice (3:00 @ SR) – A grassroots effort to reform our electoral system so that people like Trump don't end up in office again. More information: www.facebook.com/yesonrankedchoice/
+Yes on Ranked Choice (3:00 @ SR) – A grassroots effort to reform our electoral system so that people like Trump don't end up in office again. [More information](www.facebook.com/yesonrankedchoice/)
 
 
