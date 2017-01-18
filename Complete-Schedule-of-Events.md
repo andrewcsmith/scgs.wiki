@@ -12,9 +12,10 @@ Rally at Quarry Plaza and march to Downtown
 
 ### 1:30 – 3:45 pm: Workshops, Teach-ins, and Art Projects 
 
-All-afternoon: Rising Waves Art Project (Pacific & Soquel)
+1:00 - 3:00 pm: Rising Waves Art Project (Pacific & Soquel)  
 More information: http://scruzclimact.pbworks.com/w/page/114531451/Rising%20Seas%20Art%20Project
-3:30 pm: Peace Mob Gathering at Mission Plaza Park
+
+3:30 pm: Peace Mob Gathering at Mission Plaza Park  
 More information: http://www.moveintuit.com/flash-mobs.html
 
 1:30 – 2:15 pm: Session #1   
