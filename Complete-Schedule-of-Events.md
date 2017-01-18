@@ -52,11 +52,11 @@ Post-Snowden Privacy (2:15 @ SR) – Learn how to protect your online identity, 
 
 Reproductive Justice (1:30 @ SCPL) – Workshop held by the Faculty Organizing Group at UCSC. Panelists will each discuss one aspect of reproductive justice work and offer some suggestions on how we can support the ongoing efforts of those in the Santa Cruz and the broader community as we face a future of threats to reproductive justice on all fronts.
 
-Sanctuary City Santa Cruz (2:15 @ VMB) – This workshop will introduce ongoing projects related to sanctuary and anti-bullying in the Santa Cruz area and then open it up for discussion of future visions. It will focus on creating a network that will make Santa Cruz a strong sanctuary city. [More information.](www.sanctuary-sc.net)
+Sanctuary City Santa Cruz (2:15 @ VMB) – This workshop will introduce ongoing projects related to sanctuary and anti-bullying in the Santa Cruz area and then open it up for discussion of future visions. It will focus on creating a network that will make Santa Cruz a strong sanctuary city. [More information.](http://www.sanctuary-sc.net)
 
-Tenants' Rights (2:15 @ FKG) – Organized by the [Santa Cruz Tenants' Organizing Committee](www.facebook.com/sctoc), this abbreviated tenants' rights workshop will give renters present an idea about laws protecting them they may not have known about.
+Tenants' Rights (2:15 @ FKG) – Organized by the [Santa Cruz Tenants' Organizing Committee](http://www.facebook.com/sctoc), this abbreviated tenants' rights workshop will give renters present an idea about laws protecting them they may not have known about.
 
-Spiritual Activism (1:30 @ SR) – How to maintain grounding and peace of mind while engaging in effective activism in 2017 and beyond. Organized by [Ami Chen](www.AmiChen.com).
+Spiritual Activism (1:30 @ SR) – How to maintain grounding and peace of mind while engaging in effective activism in 2017 and beyond. Organized by [Ami Chen](http://www.AmiChen.com).
 
 The Singing Scientist (1:30 @ FKG) – Environmental education music for kids and adults. Local singer/songwriter and UCSC chemistry instructor Peter Weiss will sing originals and conduct sing-alongs to help inspire us to protect the environment and each other. [Peter's latest album.](http://www.cdbaby.com/cd/peterweissandtheearthran)
 
@@ -64,6 +64,6 @@ Unions, Revolutions, and Other Social Change (3:00 @ SCPL) – Workshop held by 
 
 Why Anti-Capitalism Now (3:00 @ FKG) – Organized by members of [Radical System Change Santa Cruz](https://scej.wordpress.com/rscsc/), this workshop will open a discussion about anti-capitalism as the necessary basis of political opposition today.
 
-Yes on Ranked Choice (3:00 @ SR) – A grassroots effort to reform our electoral system so that people like Trump don't end up in office again. [More information.](www.facebook.com/yesonrankedchoice/)
+Yes on Ranked Choice (3:00 @ SR) – A grassroots effort to reform our electoral system so that people like Trump don't end up in office again. [More information.](http://www.facebook.com/yesonrankedchoice/)
 
 
