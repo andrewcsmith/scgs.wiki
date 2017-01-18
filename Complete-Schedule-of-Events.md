@@ -56,7 +56,7 @@ Sanctuary City Santa Cruz (2:15 @ VMB) – This workshop will introduce ongoing 
 
 Tenants' Rights (2:15 @ FKG) – Organized by the [Santa Cruz Tenants' Organizing Committee](http://www.facebook.com/sctoc), this abbreviated tenants' rights workshop will give renters present an idea about laws protecting them they may not have known about.
 
-Spiritual Activism (1:30 @ SR) – How to maintain grounding and peace of mind while engaging in effective activism in 2017 and beyond. Organized by [Ami Chen](http://www.AmiChen.com).
+Spiritual Activism (1:30 @ SR) – Inspired by facilitator [Ami Chen's](http://www.AmiChen.com) work in communities across the US, as well as by the intuitive, spirit-based nature of the protest at Standing Rock, this will be an interactive teach-in focused on helping all of us feel personally empowered to follow our own wisdom into activism in 2017, and beyond.
 
 The Singing Scientist (1:30 @ FKG) – Environmental education music for kids and adults. Local singer/songwriter and UCSC chemistry instructor Peter Weiss will sing originals and conduct sing-alongs to help inspire us to protect the environment and each other. [Peter's latest album.](http://www.cdbaby.com/cd/peterweissandtheearthran)
 
