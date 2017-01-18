@@ -12,8 +12,10 @@ Rally at Quarry Plaza and march to Downtown
 
 ### 1:30 – 3:45 pm: Workshops, Teach-ins, and Art Projects 
 
-All-afternoon: Rising Waves Art Project (Pacific & Soquel)  
-3:30 pm: Peace Mob Gathering at Mission Plaza Park  
+All-afternoon: Rising Waves Art Project (Pacific & Soquel)
+More information: http://scruzclimact.pbworks.com/w/page/114531451/Rising%20Seas%20Art%20Project
+3:30 pm: Peace Mob Gathering at Mission Plaza Park
+More information: http://www.moveintuit.com/flash-mobs.html
 
 1:30 – 2:15 pm: Session #1   
 Santa Cruz Public Library: Reproductive Justice   
@@ -21,13 +23,13 @@ SubRosa: Spiritual Activism
 Felix Kulpa Gallery: The Singing Scientist
 
 2:15 – 3:00 pm: Session #2   
-Galleria: Sanctuary City Santa Cruz  
+Veterans Memorial Building: Sanctuary City Santa Cruz  
 Santa Cruz Public Library: Political Change and Emerging Technologies  
 SubRosa: Post-Snowden Privacy  
 Felix Kulpa Gallery: Santa Cruz Tenants Organizing Committee
 
 3:00 – 3:45 pm: Session #3  
-Galleria: Sanctuary City Santa Cruz (continued)  
+Veterans Memorial Building: Sanctuary City Santa Cruz (continued)  
 Santa Cruz Public Library: Unions, Revolutions, and other Social Change  
 SubRosa: Yes on Ranked Choice  
 Felix Kulpa Gallery: Why Anti-Capitalism Now
@@ -38,8 +40,8 @@ Felix Kulpa Gallery: Why Anti-Capitalism Now
 
 ## Workshops / Teach-ins: Venues and Descriptions
 
-Galleria (G): 740 Front St., Suite #165  
-Santa Cruz Public Library (SCPL): 224 Church St  
+Veterans Memorial Building (VMB): 846 Front St. 
+Santa Cruz Public Library (SCPL): 224 Church St.
 SubRosa (SR): 703 Pacific Ave.  
 Felix Kulpa Gallery (FKG): 107 Elm St.
 
@@ -49,7 +51,7 @@ Post-Snowden Privacy (2:15 @ SR) – Learn how to protect your online identity, 
 
 Reproductive Justice (1:30 @ SCPL) – Workshop held by the Faculty Organizing Group at UCSC.
 
-Sanctuary City Santa Cruz (2:15 @ G) – This workshop will introduce ongoing projects related to sanctuary and anti-bullying in the Santa Cruz area and then open it up for discussion of future visions. It will focus on creating a network that will make Santa Cruz a strong sanctuary city.
+Sanctuary City Santa Cruz (2:15 @ VMB) – This workshop will introduce ongoing projects related to sanctuary and anti-bullying in the Santa Cruz area and then open it up for discussion of future visions. It will focus on creating a network that will make Santa Cruz a strong sanctuary city.
 
 Santa Cruz Tenants Organizing Committee (2:15 @ FKG) – Abbreviated tenants' rights workshop to give renters present an idea about laws protecting them they may not have known about.
 
