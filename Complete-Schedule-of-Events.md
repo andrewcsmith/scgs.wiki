@@ -50,7 +50,7 @@ Reproductive Justice (1:30 @ SCPL) – Workshop held by the Faculty Organizing G
 
 Banner Making at The Fábrica (1:30 @ TF) – Join volunteers at [your favorite textile arts collective](http://thefabrica.org/) for a communal protest banner sewing bee. We'll provide Fábrica materials and work together to sew something that expresses our outrage.
 
-Spiritual Activism (1:30 @ SR) – Inspired by facilitator [Ami Chen's](http://www.AmiChen.com) work in communities across the US, as well as by the intuitive, spirit-based nature of the protest at Standing Rock, this will be an interactive teach-in focused on helping all of us feel personally empowered to follow our own wisdom into activism in 2017, and beyond.
+Spiritual Activism (1:30 @ SR) – Inspired by facilitator [Ami Chen's](http://www.AmiChen.com) work in communities across the US, as well as by the intuitive, spirit-based nature of the protest at Standing Rock, this will be an interactive teach-in focused on helping all of us feel personally empowered to follow our own wisdom into activism in 2017, and beyond. Ami is joined by Miles Taylor, who spent 3 weeks at Standing Rock helping to build structures for the DAPL protest and encampment.
 
 The Singing Scientist (1:30 @ FKG) – Environmental education music for kids and adults. Local singer/songwriter and UCSC chemistry instructor Peter Weiss will sing originals and conduct sing-alongs to help inspire us to protect the environment and each other. [Peter's latest album.](http://www.cdbaby.com/cd/peterweissandtheearthran)
 
