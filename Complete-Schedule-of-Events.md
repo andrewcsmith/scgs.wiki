@@ -35,7 +35,7 @@ Felix Kulpa Gallery: Why Anti-Capitalism Now
 
 ### 4:00 – 4:30 pm: Knock down effigy of Trump’s proposed border wall (Pacific Ave. & Mission St.) 
 
-### 5:00 - 7:00 pm: General Assembly, Room 7, Louden Nelson Community Center, to discuss future plans, organizing actions, and resources for resisting a Trump administration
+### 5:00 - 7:00 pm: General Assembly to discuss future plans, organizing actions, and resources for resisting a Trump administration (Room 7, Louden Nelson Community Center)
 
 ## Workshops / Teach-ins: Venues and Descriptions
 
