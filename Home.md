@@ -7,7 +7,7 @@ This wiki is for coordination of materials relating to the J20 General Strike in
 - 12:00-1:30: Gather for rally at Clock Tower
 - 1:30-3:45: Workshops and Teach-ins ([Complete Schedule](https://github.com/andrewcsmith/scgs/wiki/Complete-Schedule-of-Events))
 - 4:00-4:30: Knock down effigy of The Wall
-- 5:00 onward at Clock Tower Plaza: General Assembly to discuss future steps; mobile signups for future neighborhood organizing
+- 5:00-7:00: General Assembly to discuss future steps; mobile signups for future neighborhood organizing (Room 7, Louden Nelson Community Center)
 
 ## Facebook events:
 
