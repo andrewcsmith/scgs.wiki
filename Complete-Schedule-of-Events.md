@@ -19,7 +19,8 @@ Rally at Quarry Plaza and march to Downtown
 1:30 – 2:15 pm: Session #1   
 Santa Cruz Public Library: Reproductive Justice   
 SubRosa: Spiritual Activism  
-Felix Kulpa Gallery: The Singing Scientist
+Felix Kulpa Gallery: The Singing Scientist   
+The Fábrica: Banner Making at the Fábrica
 
 2:15 – 3:00 pm: Session #2   
 Veterans Memorial Building: Sanctuary City Santa Cruz  
@@ -42,7 +43,8 @@ Felix Kulpa Gallery: Why Anti-Capitalism Now
 Veterans Memorial Building (VMB): 846 Front St.  
 Santa Cruz Public Library (SCPL): 224 Church St.  
 SubRosa (SR): 703 Pacific Ave.  
-Felix Kulpa Gallery (FKG): 107 Elm St.
+Felix Kulpa Gallery (FKG): 107 Elm St.   
+The Fábrica (TF): 703 Pacific Ave.
 
 Political Change and Emerging Technologies (2:15 @ SCPL) – Mass Surveillance, Neuromarketing, Mind Control. Organized by Chris Hables Gray, Fellow and Continuing Lecturer, Crown College, UCSC, editor of
 *The Cyborg Handbook* and author of
@@ -51,6 +53,8 @@ Political Change and Emerging Technologies (2:15 @ SCPL) – Mass Surveillance,
 Post-Snowden Privacy (2:15 @ SR) – Learn how to protect your online identity, and use PGP to encrypt emails. [More information.](mailto:fractaliciousscience@gmail.com)
 
 Reproductive Justice (1:30 @ SCPL) – Workshop held by the Faculty Organizing Group at UCSC. Panelists will each discuss an aspect of reproductive justice -- an approach to reproductive rights that includes, but expands far beyond, birth control and abortion access -- and offer some comments and suggestions on how we can support the ongoing efforts of RJ organizations and causes locally.
+
+Banner Making at the Fábrica (1:30 @ TF) – Join volunteers at [your favorite textile arts collective](http://thefabrica.org/) for a communal protest banner sewing bee. We'll provide Fábrica materials and work together to sew something that expresses our outrage.
 
 Sanctuary City Santa Cruz (2:15 @ VMB) – This workshop will introduce ongoing projects related to sanctuary and anti-bullying in the Santa Cruz area and then open it up for discussion of future visions. It will focus on creating a network that will make Santa Cruz a strong sanctuary city. [More information.](http://www.sanctuary-sc.net)
 
