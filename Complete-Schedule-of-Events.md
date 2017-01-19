@@ -50,7 +50,7 @@ Political Change and Emerging Technologies (2:15 @ SCPL) – Mass Surveillance,
 
 Post-Snowden Privacy (2:15 @ SR) – Learn how to protect your online identity, and use PGP to encrypt emails. [More information.](mailto:fractaliciousscience@gmail.com)
 
-Reproductive Justice (1:30 @ SCPL) – Workshop held by the Faculty Organizing Group at UCSC. Panelists will each discuss one aspect of reproductive justice work and offer some suggestions on how we can support the ongoing efforts of those in the Santa Cruz and the broader community as we face a future of threats to reproductive justice on all fronts.
+Reproductive Justice (1:30 @ SCPL) – Workshop held by the Faculty Organizing Group at UCSC. Panelists will each discuss an aspect of reproductive justice -- an approach to reproductive rights that includes, but expands far beyond, birth control and abortion access -- and offer some comments and suggestions on how we can support the ongoing efforts of RJ organizations and causes locally.
 
 Sanctuary City Santa Cruz (2:15 @ VMB) – This workshop will introduce ongoing projects related to sanctuary and anti-bullying in the Santa Cruz area and then open it up for discussion of future visions. It will focus on creating a network that will make Santa Cruz a strong sanctuary city. [More information.](http://www.sanctuary-sc.net)
 
